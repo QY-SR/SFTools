@@ -1,0 +1,15 @@
+{
+  "name": "ai-detector-backend",
+  "version": "1.0.0",
+  "description": "AI检测站后端服务",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "prod": "pm2 start server.js --name ai-backend"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "pm2": "^6.0.14"
+  }
+}
